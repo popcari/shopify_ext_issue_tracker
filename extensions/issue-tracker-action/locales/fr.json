@@ -1,0 +1,4 @@
+{
+  "name": "Issue tracker action",
+  "welcome": "Bienvenue dans l'extension {{target}}!"
+}
